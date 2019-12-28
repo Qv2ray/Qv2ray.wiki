@@ -2,6 +2,9 @@
 
 Current supported version is `v2.0_rc`.
 
+## Getting Started
+Please read the [User Manual](Manual).
+
 ## Features
 * Cross-platform, multi-distribution support
   * Windows ✅ / macOS ✅ / Linux ✅ 
@@ -33,10 +36,6 @@ Current supported version is `v2.0_rc`.
 * Latency Testing (TCP)
   * Single Host Testing
   * Batched Testing
-
-
-## Getting Started
-> TODO: Getting Started
 
 ## FAQ
 > TODO: FAQ
