@@ -11,7 +11,7 @@ Current supported version is `v2.0_rc`.
 ## FAQ
 > TODO: FAQ
 
-## Contribute
+## Contributing
 There are many ways to help improve Qv2ray, even if you do not know how to code.
 Here are some of them:
 
