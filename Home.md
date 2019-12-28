@@ -8,6 +8,12 @@ For most of the users, [Getting-Started](Getting-Started) will help them setup Q
 For a detailed documentation of all functionalities, please view the [User Manual](Manual).
 
 ## Features
+The completed feature list is too long to read.
+<details>
+<summary>
+Click Here To Expand
+</summary>
+
 * Cross-platform, multi-distribution support
   * Windows ✅ / macOS ✅ / Linux ✅ 
   * Arch Linux ✅  / Ubuntu ✅ / ...
@@ -38,6 +44,8 @@ For a detailed documentation of all functionalities, please view the [User Manua
 * Latency Testing (TCP)
   * Single Host Testing
   * Batched Testing
+
+</details>
 
 ## FAQ
 > TODO: FAQ
