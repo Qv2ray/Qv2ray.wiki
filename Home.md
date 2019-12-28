@@ -8,44 +8,7 @@ For most of the users, [Getting-Started](Getting-Started) will help them setup Q
 For a detailed documentation of all functionalities, please view the [User Manual](Manual).
 
 ## Features
-The completed feature list is too long to read.
-<details>
-<summary>
-Click Here To Expand
-</summary>
-
-* Cross-platform, multi-distribution support
-  * Windows ✅ / macOS ✅ / Linux ✅ 
-  * Arch Linux ✅  / Ubuntu ✅ / ...
-* Versatile Host Importing
-  * Direct Importing from JSON Files
-  * Batched Vmess Importing with Error Tolerance
-  * Screen QR Code Importing
-  * Advanced / Manual Configuration
-* Subscriptions
-  * Manual Updating
-  * (WIP) Automated Updating
-* Built-in Host Editors
-  * Simple Outbound Editor
-  * Custom JSON Editor
-  * **Complex Route Editor with Flow Diagram**
-* (Almost) Full Functionality Support
-  * Automatic Connecting
-  * Multiplexing
-  * Transparent Proxy
-  * tProxy Support
-  * Start with System (Windows)
-  * System Proxy Integration (Windows / macOS / Linux GNOME)
-  * PAC / GFWList Support
-* Real-time Speed & Data Usage Monitoring
-  * Inbound / Outbound Statistics in Status Bar 
-  * **Dedicated Speed Graph**
-  * (Unstable) Windows / KDE Plasma Monitor Toolbar Integration 
-* Latency Testing (TCP)
-  * Single Host Testing
-  * Batched Testing
-
-</details>
+Please view [Features](Features) page.
 
 ## FAQ
 > TODO: FAQ
