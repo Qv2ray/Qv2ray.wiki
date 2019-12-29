@@ -1,6 +1,6 @@
 **Qv2ray** is a cross-platform v2ray graphical frontend written in Qt.
 
-Currently supported version is `v2.0_rc`.
+The supported version currently is `v2.0_rc`.
 
 ## 🚀 Getting Started
 For most of the users, [Getting-Started](Getting-Started) will help them set up Qv2ray quickly.
