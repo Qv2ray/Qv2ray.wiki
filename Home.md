@@ -1,11 +1,11 @@
 **Qv2ray** is a cross-platform v2ray graphical frontend written in Qt.
 
-Current supported version is `v2.0_rc`.
+Currently supported version is `v2.0_rc`.
 
 ## 🚀 Getting Started
-For most of the users, [Getting-Started](Getting-Started) will help them setup Qv2ray quickly.
+For most of the users, [Getting-Started](Getting-Started) will help them set up Qv2ray quickly.
 
-For a detailed documentation of all functionalities, please view the [User Manual](Manual).
+For detailed documentation of all functionalities, please view the [User Manual](Manual).
 
 ## 📃 Features
 Please view [Features](Features).
@@ -17,10 +17,10 @@ Please view [FAQ](FAQ).
 There are many ways to help improve Qv2ray, even if you do not know how to code.
 Here are some of them:
 
-1. 🌐**Translation**. Help translating Qv2ray to more languages, or, improve the quality of current translations:
+1. 🌐 **Translation**. Help to translate Qv2ray to more languages, or, improve the quality of current translations:
    You may find us at https://crowdin.com/project/qv2ray.
-2. 🐛**Filing Bugs**. Report bugs or incidents of Qv2ray, by posting an issue at https://github.com/lhy0403/Qv2ray/issues.
-3. 💡**Suggest New Features**. https://github.com/lhy0403/Qv2ray
-4. ⚙️**Hacking Qv2ray**. Check out and hack the code of Qv2ray, followed by high-quality pull requests!
-5. 📆**Ecology Volunteers**. Help us maintain and organize the social of Qv2ray.
+2. 🐛 **Filing Bugs**. Report bugs or incidents of Qv2ray, by posting an issue at https://github.com/lhy0403/Qv2ray/issues.
+3. 💡 **Suggest New Features**. https://github.com/lhy0403/Qv2ray
+4. ⚙️ **Hacking Qv2ray**. Check out and hack the code of Qv2ray, followed by high-quality pull requests!
+5. 📆 **Ecology Volunteers**. Help us maintain and organize the community of Qv2ray.
 6. ...and even more!
