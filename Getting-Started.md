@@ -13,6 +13,7 @@ Do as the follows:
    - For Windows 64bit Users: `Qv2ray-refs.tags.*******-win64.zip`
    - For Linux 64bit Users: `Qv2ray-refs.tags.*******-linux.AppImage`
    - For macOS Users: `Qv2ray-refs.tags.*******-macOS.tar.gz`
+
 Where `*******` is the version of that release.
 
 ### GitHub Actions Artifact
