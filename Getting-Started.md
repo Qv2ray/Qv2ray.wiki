@@ -39,7 +39,7 @@ You may acquire officially maintained `PKGBUILD` file from AUR (Arch User Reposi
 ##### Getting from AUR, using an AUR Helper 
 You may use an AUR helper such as `yay`, `yaourt`, `pikaur` and so on to automatically handle the build process of AUR packages. 
 
-> NOTE: The following example is utilizing `yay`. For other AUR helpers, check the usage in respective documentations.
+> :information_source: NOTE: The following example is utilizing `yay`. For other AUR helpers, check the usage in respective documentations.
 
 First, you may try searching `qv2ray` in AUR:
 ```bash
@@ -54,7 +54,8 @@ Then, choose the adequate version of Qv2ray to install. There are two versions a
 1. **Stable version**, with package name `qv2ray`. This package is built from the `master` branch of Git repository, and shall be stable enough for cautious users. 
 2. **Development version**, with package name `qv2ray-dev-git`. This package is built from the `dev` branch of Git repository. Along with the newest features and improvements, there are potential risks for using an unstable distribution. 
 
-> NOTES FOR "STABLE" VERSION 1:
+> :warning:  NOTES FOR "STABLE" VERSION 1:
+> 
 > With the release of Qv2ray `v1.99.4` (`v2 Alpha 4`), the "stable" version `v1.3.8.0`, will not be maintained for a very long time. We'd suggest users try `qv2ray-dev-git` in order to push forward the development process of our project. However, patches of crucial bugs in `v1.3.8.0` will be back-ported, if the team members are free.
 
 Choose according to your actual situation. Here, we choose to install `qv2ray-dev-git`:
