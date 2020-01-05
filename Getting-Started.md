@@ -6,6 +6,7 @@ This document will guide you through the basic setup of Qv2ray.
 * [Step 3: Importing Hosts into Qv2ray](#step-3-importing-hosts-into-qv2ray)
 * [Step 4: Configuring Browsers / Softwares to Use Qv2ray](#step-4-configuring-browsers--softwares-to-use-qv2ray)
 * [Further Steps](#further-steps)
+* [Troubleshooting](#troubleshooting)
 
 ## Step 1: Getting Qv2ray Distribution
 To get started with Qv2ray, you should first obtain a release of Qv2ray. 
@@ -77,4 +78,7 @@ Qv2ray will be ready to use after finishing the command.
 > TODO: Expand the stub
 
 ## Further Steps
+> TODO: Expand the stub
+
+## Troubleshooting
 > TODO: Expand the stub
