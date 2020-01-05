@@ -36,7 +36,7 @@ If you are fed up with the functionalities of stable versions and willing to try
 #### Arch Linux
 You may acquire officially maintained `PKGBUILD` file from AUR (Arch User Repository, https://aur.archlinux.org/), which will instruct the build process of Qv2ray.
 
-##### Getting from AUR, using an AUR Helper 
+##### Getting from AUR, using an AUR Helper
 You may use an AUR helper such as `yay`, `yaourt`, `pikaur` and so on to automatically handle the build process of AUR packages. 
 
 > :information_source: NOTE: The following example is utilizing `yay`. For other AUR helpers, check the usage in respective documentations.
@@ -65,7 +65,28 @@ $ yay -S qv2ray-dev-git
 
 Qv2ray will be ready to use after finishing the command.
 
+##### Getting from AUR, the hard way
+Clone the AUR repository (`qv2ray-dev-git` as an example):
+```bash
+$ git clone https://aur.archlinux.org/qv2ray-dev-git.git
+```
 
+Enter `PKGBUILD` folder:
+```bash
+$ cd qv2ray-dev-git
+```
+
+Build Qv2ray:
+```bash
+$ makepkg -sf
+```
+
+Install the generated package after building:
+```bash
+$ sudo pacman -U qv2ray-dev-git-v1.99.4.2550-1-x86_64.pkg.tar.zst
+```
+
+You are done.
 ### Building From Source
 
 
