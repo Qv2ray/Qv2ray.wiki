@@ -1,5 +1,12 @@
 This document will guide you through the basic setup of Qv2ray.
 
+## Table of Contents
+* [Step 1: Getting Qv2ray Distribution](#step-1-getting-qv2ray-distribution)
+* [Step 2: Configuring `v2ray` Core](#step-2-configuring-v2ray-core)
+* [Step 3: Importing Hosts into Qv2ray](#step-3-importing-hosts-into-qv2ray)
+* [Step 4: Configuring Browsers / Softwares to Use Qv2ray](#step-4-configuring-browsers--softwares-to-use-qv2ray)
+* [Further Steps](#further-steps)
+
 ## Step 1: Getting Qv2ray Distribution
 To get started with Qv2ray, you should first obtain a release of Qv2ray. 
 
@@ -52,6 +59,7 @@ Then, choose the adequate version of Qv2ray to install. There are two versions a
 Choose according to your actual situation. Here, we choose to install `qv2ray-dev-git`:
 ```bash
 $ yay -S qv2ray-dev-git
+```
 
 Qv2ray will be ready to use after finishing the command.
 
@@ -65,7 +73,7 @@ Qv2ray will be ready to use after finishing the command.
 ## Step 3: Importing Hosts into Qv2ray
 > TODO: Expand the stub
 
-## Step 4: Configuring Browsers / Software to Use Qv2ray
+## Step 4: Configuring Browsers / Softwares to Use Qv2ray
 > TODO: Expand the stub
 
 ## Further Steps
