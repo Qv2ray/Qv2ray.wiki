@@ -39,9 +39,9 @@ cd Qv2ray
 # To build Qv2ray, it's necessary to generate gRPC and Protobuf headers
 #     since they are used in the API subsystem.
 #
-# For Linux users: ./tools/gen_grpc.sh
-# For macOS users: ./tools/deps_macOS.sh
-# For Windows users: .\tools\grpc_gen.bat
+For Linux users: ./tools/gen_grpc.sh
+For macOS users: ./tools/deps_macOS.sh
+For Windows users: .\tools\grpc_gen.bat
 #
 # After using the above shell script, 4 files will be generated into the ./lib directory.
 #     Please read below about the details of the shell scripts used above, if interested.
@@ -59,8 +59,8 @@ qmake ..
 
 # Begin to build Qv2ray, using concurrency 4.
 #
-# For Linux/macOS users, please use `make -j4`
-# For Windows users, please use `mingw32-make -j4`
+For Linux/macOS users, please use `make -j4`
+For Windows users, please use `mingw32-make -j4`
 ```
 
 ### Detailed explanation of scripts located within `./tools` subfolder.
