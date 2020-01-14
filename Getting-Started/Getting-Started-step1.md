@@ -51,7 +51,7 @@ Then, choose the adequate version of Qv2ray to install. There are two versions a
 
 > :warning:  NOTES FOR "STABLE" VERSION 1:
 > 
-> With the release of Qv2ray `v1.99.4` (`v2 Alpha 4`), the "stable" version `v1.3.8.0`, will not be maintained for a very long time. We'd suggest users try `qv2ray-dev-git` in order to push forward the development process of our project. However, patches of crucial bugs in `v1.3.8.0` will be back-ported, if the team members are free.
+> With the release of Qv2ray `v1.99.5` (`v2 RC 2`), the "stable" version `v1.3.8.0`, will not be maintained for a very long time. We'd suggest users try `qv2ray-dev-git` in order to push forward the development process of our project. However, patches of crucial bugs in `v1.3.8.0` will be back-ported, if the team members are free.
 
 Choose according to your actual situation. Here, we choose to install `qv2ray-dev-git`:
 ```bash
