@@ -30,7 +30,7 @@ Please make sure you have already met all the dependency requirements.
 
 Let's assume you have used the SCM to download the source code, the directory is called `./Qv2ray`:
 
-- The script below is for Linux users. 
+### For Linux users. 
 ```bash
 cd Qv2ray
 
@@ -53,3 +53,13 @@ qmake ..
 # Begin to build Qv2ray, using concurrency 4.
 make -j4
 ```
+
+### For macOS Users
+
+You should have installed homebrew on macOS, which will be used to download grpc and protobuf packages.
+Assume you have Qt installed and currently configured the $PATH which can let one execute at lease `qmake --version`
+
+- macOS build looks similar to the Linux build process, 
+- However, you should use `./tools/deps_macOS.sh` instead of `gen_grpc.sh` for Linux.
+
+The `deps_macOS.sh` will install grpc and protobuf automatically, after that, it calls `grpc_gen.sh` which does actually the same as what it on Linux behaves.
