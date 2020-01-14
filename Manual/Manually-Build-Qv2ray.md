@@ -31,7 +31,7 @@ Please make sure you have already met all the dependency requirements.
 Assume you have Qt installed and currently configured the $PATH which can execute at lease `qmake --version` within the Terminal/Shell/Command Prompt, and you have used the SCM to download the source code, the directory is called `./Qv2ray`:
 
 ### Build Scripts
-```
+```base
 cd Qv2ray
 
 # To build Qv2ray, it's necessary to generate gRPC and Protobuf headers
