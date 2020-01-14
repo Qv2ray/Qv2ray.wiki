@@ -61,15 +61,15 @@ qmake ..
 # For Windows users, please use `mingw32-make -j4`
 ```
 
-### For Linux Users
+### Detailed explanation of scripts located within `./tools` subfolder.
+#### For Linux Users
 You should install grpc and protobuf using your distros' package mangaer:
 
 - ArchLinux: `pacman -S grpc protobuf`
 
 Then use ./tools/grpc_gen.sh to generate the files.
 
-### For macOS Users
-
+#### For macOS Users
 You should have installed homebrew on macOS, which will be used to download grpc and protobuf packages.
 
 - macOS build looks similar to the Linux build process, 
@@ -78,7 +78,6 @@ You should have installed homebrew on macOS, which will be used to download grpc
 The `deps_macOS.sh` will install grpc and protobuf automatically, after that, it calls `grpc_gen.sh` which does actually the same as what it on Linux behaves.
 
 ### For Windows Users.
-
 gRPC and protobuf on Windows platform, especially with MinGW, is buggy, thus we provide pre-built libs binary for Windows Users, those files are from MSys2 project repo.
 
 Quite similar with macOS, Windows users should call `grpc_gen.bat` which extracts `gRPC-win32.tar.gz` to the `./libs` directory, and `protoc.exe` to generate those files, instead of `grpc_gen.sh`.
