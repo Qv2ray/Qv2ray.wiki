@@ -89,5 +89,5 @@ You are done.
 
 --------------------------
 
-[Next Page](Getting-Started-step2.md)
+[Next Page](Getting-Started-step2)
 

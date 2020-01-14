@@ -3,7 +3,7 @@
 The supported version currently is `v2.0_rc`.
 
 ## 🚀 Getting Started
-For most of the users, [Getting-Started](Getting-Started) will help them set up Qv2ray quickly.
+For most of the users, [Getting-Started](Getting-Started-step0) will help them set up Qv2ray quickly.
 
 For detailed documentation of all functionalities, please view the [User Manual](Manual).
 

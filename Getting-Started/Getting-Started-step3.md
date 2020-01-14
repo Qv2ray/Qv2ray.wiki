@@ -6,7 +6,7 @@ This document will guide you through the basic setup of Qv2ray.
 
 -----------------
 
-[Previous Page](Getting-Started-step2.md)
+[Previous Page](Getting-Started-step2)
 
-[Next Page](Getting-Started-step4.md)
+[Next Page](Getting-Started-step4)
 

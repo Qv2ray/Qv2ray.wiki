@@ -8,5 +8,5 @@ This document will guide you through the basic setup of Qv2ray.
 
 --------------------------
 
-[Next Page](Getting-Started-step1.md)
+[Next Page](Getting-Started-step1)
 

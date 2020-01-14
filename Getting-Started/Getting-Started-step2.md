@@ -22,7 +22,7 @@ geoip.dat   geosite.dat   v2ctl   v2ray
 
 ----------------------
 
-[Previous Page](Getting-Started-step1.md)
+[Previous Page](Getting-Started-step1)
 
-[Next Page](Getting-Started-step3.md)
+[Next Page](Getting-Started-step3)
 
