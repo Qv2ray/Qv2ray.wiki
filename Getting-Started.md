@@ -91,7 +91,22 @@ You are done.
 
 
 ## Step 2: Configuring `v2ray` Core
-> TODO: Expand the stub
+After a correct and successful installation of Qv2ray onto your system, it is necessary to configure Qv2ray on v2ray core files before actually using it. 
+
+### 1. Download & Install the `v2ray` core files
+Due to some political reasons, Qv2ray itself *does not* include a distribution of `v2ray` executable files, namely the v2ray core, and most of the time it it required for user themselves to download them.
+
+If you are using a distribution whose package manager can handle `v2ray` core and assets, it is usually the best to install through package manager, since the system will handle the automatic upgrade of v2ray core. For Arch Linux users, you may install `v2ray`, `v2ray-geoip` and `v2ray-domail-list-community` packages, and that's enough. For other distributions, please read below:
+
+Go to [the official GitHub Release page of `v2ray/v2ray-core`](https://github.com/v2ray/v2ray-core/releases) and check the most recent stable build. Choose according to your platform in the asset files. For example, Windows 64-bit users may download `v2ray-windows-64.zip`, Mac OS users may download `v2ray-macos.zip`, and for most of the Linux users, `v2ray-linux-64.zip`.
+
+Extract the v2ray core files into a fixed position. As a default, it is suggested to extract the files into `~/.qv2ray/vcore`, where `~` means the home directory of your username. Make sure that these files exists directly in your directory:
+```
+geoip.dat   geosite.dat   v2ctl   v2ray
+```
+
+### 2. Configure Qv2ray to use the installed core
+
 
 ## Step 3: Importing Hosts into Qv2ray
 > TODO: Expand the stub
