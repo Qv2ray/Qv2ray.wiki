@@ -2,7 +2,7 @@ This document will guide you through the basic setup of Qv2ray.
 
 ## Step 0: A brief introduction
 
--## Table of Contents
+## Table of Contents
 
 - [Step 1: Getting Qv2ray Distribution](Getting-Started-step1)
 - [Step 2: Configuring `v2ray` Core](Getting-Started-step2)
