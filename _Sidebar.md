@@ -1,6 +1,11 @@
 ### Welcome to Qv2ray Wiki
  - [Home](Home)
- - [Getting Started](Getting-Started)
+ - [Getting Started](Getting-Started/Getting-Started-step0.md)
+    - [Step 1](Getting-Started/Getting-Started-step1.md)
+    - [Step 2](Getting-Started/Getting-Started-step2.md)
+    - [Step 3](Getting-Started/Getting-Started-step3.md)
+    - [Step 4](Getting-Started/Getting-Started-step4.md)
+    - [Step 5](Getting-Started/Getting-Started-step5.md)
  - [Features](Features)
  - [Manual](Manual)
  - [FAQ](FAQ)
