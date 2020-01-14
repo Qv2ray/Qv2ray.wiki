@@ -62,30 +62,25 @@ Qv2ray will be ready to use after finishing the command.
 
 ##### b. Getting from AUR, the hard way
 
-Clone the AUR repository (`qv2ray-dev-git` as an example):
 ```bash
+# 1. Clone the AUR repository (`qv2ray-dev-git` as an example):
 $ git clone https://aur.archlinux.org/qv2ray-dev-git.git
-```
 
-Enter `PKGBUILD` folder:
-```bash
+# 2. Enter `PKGBUILD` folder:
 $ cd qv2ray-dev-git
-```
 
-Build Qv2ray:
-```bash
+# 3. Build Qv2ray:
 $ makepkg -sf
-```
 
-Install the generated package after building:
-```bash
+# 4. Install the generated package after building:
 $ sudo pacman -U qv2ray-dev-git-v1.99.4.2550-1-x86_64.pkg.tar.zst
 ```
 
 You are done.
+
 ### Building From Source
 
-
+- Please refer to [Manually-Build-Qv2ray](Manually-Build-Qv2ray) Page.
 
 --------------------------
 
