@@ -28,16 +28,21 @@ Please make sure you have already met all the dependency requirements.
 
 ## Build instructions
 
-Let's assume you have used the SCM to download the source code, the directory is called `./Qv2ray`:
+Assume you have Qt installed and currently configured the $PATH which can execute at lease `qmake --version` within the Terminal/Shell/Command Prompt, and you have used the SCM to download the source code, the directory is called `./Qv2ray`:
 
-### For Linux users. 
-```bash
+### Build Scripts
+```
 cd Qv2ray
 
 # To build Qv2ray, it's necessary to generate gRPC and Protobuf headers
 #     since they are used in the API subsystem.
-./tools/gen_grpc.sh
-# After use the above shell script, 4 files will be generated into the ./lib directory.
+#
+# For Linux users: ./tools/gen_grpc.sh
+# For macOS users: ./tools/deps_macOS.sh
+# For Windows users: .\tools\grpc_gen.bat
+#
+# After using the above shell script, 4 files will be generated into the ./lib directory.
+#     Please read below about the details of the shell scripts used above, if interested.
 
 mkdir build && cd build
 
@@ -51,15 +56,31 @@ mkdir build && cd build
 qmake ..
 
 # Begin to build Qv2ray, using concurrency 4.
-make -j4
+#
+# For Linux/macOS users, please use `make -j4`
+# For Windows users, please use `mingw32-make -j4`
 ```
+
+### For Linux Users
+You should install grpc and protobuf using your distros' package mangaer:
+
+- ArchLinux: `pacman -S grpc protobuf`
+
+Then use ./tools/grpc_gen.sh to generate the files.
 
 ### For macOS Users
 
 You should have installed homebrew on macOS, which will be used to download grpc and protobuf packages.
-Assume you have Qt installed and currently configured the $PATH which can let one execute at lease `qmake --version`
 
 - macOS build looks similar to the Linux build process, 
 - However, you should use `./tools/deps_macOS.sh` instead of `gen_grpc.sh` for Linux.
 
 The `deps_macOS.sh` will install grpc and protobuf automatically, after that, it calls `grpc_gen.sh` which does actually the same as what it on Linux behaves.
+
+### For Windows Users.
+
+gRPC and protobuf on Windows platform, especially with MinGW, is buggy, thus we provide pre-built libs binary for Windows Users, those files are from MSys2 project repo.
+
+Quite similar with macOS, Windows users should call `grpc_gen.bat` which extracts `gRPC-win32.tar.gz` to the `./libs` directory, and `protoc.exe` to generate those files, instead of `grpc_gen.sh`.
+
+**Powershell is not suggested since it may contain some extra, but conflicted syntax.**
