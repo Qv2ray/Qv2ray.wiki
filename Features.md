@@ -8,7 +8,7 @@
   * Advanced / Manual Configuration
 * Subscriptions
   * Manual Updating
-  * (WIP) Automated Updating
+  * Automated Updating
 * Built-in Host Editors
   * Simple Outbound Editor
   * Custom JSON Editor
@@ -16,9 +16,9 @@
 * (Almost) Full Functionality Support
   * Automatic Connecting
   * Multiplexing
-  * Transparent Proxy
+  * Transparent Proxy (Linux)
   * tProxy Support
-  * Start with System (Windows)
+  * Start with System
   * System Proxy Integration (Windows / macOS / Linux GNOME)
   * PAC / GFWList Support
 * Real-time Speed & Data Usage Monitoring
