@@ -1,4 +1,4 @@
-### Welcome to Qv2ray Wiki
+### Content
  - [主页](Home_zh) | [Home](Home)
  - [起步](Getting-Started-step0_zh) | [Getting Started](Getting-Started-step0)
     - [第一步](Getting-Started-step1_zh) | [Step 1](Getting-Started-step1)
