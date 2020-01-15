@@ -1,7 +1,7 @@
 # Building Qv2ray Manually
 
 You *can* build Qv2ray manually, on the platform which our official version is not currently supported (yet).
-These below are the step
+These below are the steps.
 
 **All the instructions below are written for Qv2ray v2 (`dev` or `version-v2` branch).** since Qv2ray v1 is no longer supported.
 
