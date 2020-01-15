@@ -5,7 +5,7 @@ This document will guide you through the basic setup of Qv2ray.
 To get started with Qv2ray, you should first obtain a release of Qv2ray. 
 
 ### 1. GitHub Release Binary File
-Downloading stable release binary from [Qv2ray GitHub Release](https://github.com/lhy0403/Qv2ray/releases) is favored for **Windows** and **macOS** users. This is also suitable for users of Linux distributions where Qv2ray is not officially packaged. 
+Downloading stable release binary from [Qv2ray GitHub Release](https://github.com/lhy0403/Qv2ray/releases) is favored for **Windows** and **macOS** users. This is also suitable for users of Linux distributions where Qv2ray is not officially packaged, in `AppImage` format.
 
 Do as the follows:
 1. Open [Qv2ray GitHub Release Page](https://github.com/lhy0403/Qv2ray/releases) in a web browser.
