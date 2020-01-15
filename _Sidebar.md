@@ -1,4 +1,4 @@
-### Welcome to Qv2ray Wiki
+### Contents
  - [Home](Home)
  - [Getting Started](Getting-Started-step0)
     - [Step 1](Getting-Started-step1)
