@@ -19,6 +19,6 @@ It's caused by a limit in `SUID` feature on some Linux OSes. Detailed error anal
 
 
 
-## 3. Ubuntu gives an super ugly UI
+## 3. Ubuntu gives a super ugly UI
 
 - Solution: Append `--style fusion` to the command line arg solves this problem.
