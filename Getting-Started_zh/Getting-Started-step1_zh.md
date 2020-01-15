@@ -30,7 +30,7 @@
 
 #### i. Arch Linux
 
-你可以在AUR(Arch User Repository, https://aur.archlinux.org/)中得到官方维护的`PKGBUILD`文件，
+你可以在AUR (Arch User Repository, https://aur.archlinux.org/ ) 中得到官方维护的`PKGBUILD`文件，
 它会指导Qv2ray从源码编译的过程。
 
 ##### a. 使用在 AUR Helper在AUR中安装
@@ -90,4 +90,4 @@ OK，安装结束。
 
 --------------------------
 
-[下一页](Getting-Started-step2)
+[下一页](Getting-Started-step2_zh)
