@@ -1,6 +1,6 @@
 这篇文档将会指导你完成Qv2ray基本的配置。
 
-## Step 2: 配置 `v2ray` 核心
+## 第二步: 配置 `v2ray` 核心
 在成功安装Qv2ray后，在真正使用Qv2ray之前，还需要基于v2ray核心完成一些必要的配置。
 
 ### 1. 下载安装 `v2ray` 核心文件
@@ -25,5 +25,5 @@ geoip.dat   geosite.dat   v2ctl   v2ray
 
 [上一页](Getting-Started-step1_zh)
 
-[下一页](Getting-Started-step3)
+[下一页](Getting-Started-step3_zh)
 

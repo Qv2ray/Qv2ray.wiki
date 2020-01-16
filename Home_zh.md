@@ -4,20 +4,20 @@
 
 > 中文文档翻译贡献者：[Neboer](https://github.com/Neboer)
 >
-> 英文文档请参阅[English version](Home)
+英文文档请参阅 [English version](Home)
 
 [//]: # (我也搞不懂为什么国人的项目会先写英文文档然后再根据英文文档翻译过来2333)
 
 ## 🚀 起步
 对于大多数用户, [快速入门](Getting-Started-step0_zh) 将会带领你们在短时间内上手QV2Ray。
 
-对于每一种功能对应的详细文档, 请参阅 [用户手册](Manual).
+对于每一种功能对应的详细文档, 请参阅 [用户手册](Manual_zh).
 
 ## 📃 特色
 请参阅 [软件特色](Features_zh).
 
 ## ❓ FAQ
-请参阅 [问答](FAQ).
+请参阅 [问答](FAQ_zh).
 
 ## 👷 贡献
 欢迎参与该项目的贡献中来！就算你不懂如何写代码，也还是有许多种方法可以帮助完善Qv2ray的。
