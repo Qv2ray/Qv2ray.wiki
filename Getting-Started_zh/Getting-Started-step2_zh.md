@@ -7,7 +7,7 @@
 
 由于一些原因，Qv2ray本身并不包含V2ray的核心可执行文件，这些核心文件来自一个叫做`v2ray core`的项目，需要用户手动下载安装到指定位置。
 
-如果你正在使用的Linux发行版拥有一个可以自动安装`v2ray`核心文件的包管理系统，那通过包管理安装Qv2ray是最好的选择，因为系统可以自动处理v2ray核心的更新。对于Arch Linux用户而言，你需要安装`v2ray`、`v2ray-geoip` 和 `v2ray-domail-list-community` 这三个软件就足够了；对于其他的发行版，请接着阅读下面的说明。
+如果你正在使用的Linux发行版拥有一个可以自动安装`v2ray`核心文件的包管理系统，那通过包管理安装Qv2ray是最好的选择，因为系统可以自动处理v2ray核心的更新。对于Arch Linux用户而言，你需要安装`v2ray`、`v2ray-geoip` 和 `v2ray-domain-list-community` 这三个软件就足够了；对于其他的发行版，请接着阅读下面的说明。
 
 请前往[`v2ray/v2ray-core` 官方Release页面](https://github.com/v2ray/v2ray-core/releases)，并下载最新的符合当前系统版本的稳定版软件包。比如，64位Windows用户可以下载 `v2ray-windows-64.zip` ；Mac OS 用户可以下载`v2ray-macos.zip` ；大多数Linux用户可以下载 `v2ray-linux-64.zip`。
 

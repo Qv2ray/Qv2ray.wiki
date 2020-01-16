@@ -7,7 +7,7 @@ After a correct and successful installation of Qv2ray onto your system, it is ne
 
 Due to some political reasons, Qv2ray itself *does not* include a distribution of `v2ray` executable files, namely the v2ray core, and most of the time it it required for user themselves to download them.
 
-If you are using a distribution whose package manager can handle `v2ray` core and assets, it is usually the best to install through package manager, since the system will handle the automatic upgrade of v2ray core. For Arch Linux users, you may install `v2ray`, `v2ray-geoip` and `v2ray-domail-list-community` packages, and that's enough. For other distributions, please read below:
+If you are using a distribution whose package manager can handle `v2ray` core and assets, it is usually the best to install through package manager, since the system will handle the automatic upgrade of v2ray core. For Arch Linux users, you may install `v2ray`, `v2ray-geoip` and `v2ray-domain-list-community` packages, and that's enough. For other distributions, please read below:
 
 Go to [the official GitHub Release page of `v2ray/v2ray-core`](https://github.com/v2ray/v2ray-core/releases) and check the most recent stable build. Choose according to your platform in the asset files. For example, Windows 64-bit users may download `v2ray-windows-64.zip`, Mac OS users may download `v2ray-macos.zip`, and for most of the Linux users, `v2ray-linux-64.zip`.
 
