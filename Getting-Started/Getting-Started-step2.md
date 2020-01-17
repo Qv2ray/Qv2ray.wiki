@@ -18,7 +18,7 @@ geoip.dat   geosite.dat   v2ctl   v2ray
 
 ### 2. Configure Qv2ray to use the installed core
 
-Go to Preference Window, set the vCore path to the v2ray core binary (not the folder called `v2ray`. but the binary executable file), and set the assets path to the directory where `geoip.dat` and `geoside.dat` is contained in.
+Go to Preference Window, set the vCore path to the v2ray core binary (not the folder called `v2ray`. but the binary executable file), and set the assets path to the directory where `geoip.dat` and `geosite.dat` is contained in.
 
 ----------------------
 
