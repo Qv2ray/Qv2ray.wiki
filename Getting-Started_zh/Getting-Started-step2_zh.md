@@ -19,7 +19,7 @@ geoip.dat   geosite.dat   v2ctl   v2ray
 
 ### 2. 让 Qv2ray 使用安装好的V2ray核心工作
 
-点击“首选项”，在弹出窗口中设置vCore的路径为你V2ray二进制可执行程序的安装路径（并不是叫做v2ray的文件夹，而是叫做`v2ray`的二进制可执行程序），然后把assets路径设置为包含`geoip.dat` 和 `geoside.dat`这两个文件的文件夹目录。.
+点击“首选项”，在弹出窗口中设置vCore的路径为你V2ray二进制可执行程序的安装路径（并不是叫做v2ray的文件夹，而是叫做`v2ray`的二进制可执行程序），然后把assets路径设置为包含`geoip.dat` 和 `geosite.dat`这两个文件的文件夹目录。.
 
 ----------------------
 
