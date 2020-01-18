@@ -22,3 +22,9 @@ It's caused by a limit in the `SUID` feature on some Linux OSes. Detailed error 
 ## 3. Ubuntu gives a super ugly UI
 
 - Solution: Append `--style fusion` to the command line arg may solve this problem.
+
+
+
+## 4. Cannot execute AppImage: Permission denied
+- You should grant permission before executing it.
+- Solution: `chmod +x Qv2ray.AppImage`
