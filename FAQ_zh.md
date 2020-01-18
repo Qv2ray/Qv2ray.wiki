@@ -16,3 +16,13 @@ nohup gnome-shell --replace &
 
 - 解决方案:`sudo sysctl fs.suid_dumpable=1`
 - 这个解决方案会在重启后失效。如果你希望保持这个选项，请参阅 [这里](http://ssdxiao.github.io/linux/2017/03/20/Sysctl-not-applay-on-boot.html)。
+
+
+## 3.Ubuntu启动Qv2ray后会显示一个非常难看的界面
+
+- 启动Qv2ray时添加`--style fusion`参数可能会解决这个问题。
+  
+## 4：Cannot execute AppImage: Permission denied（不能执行AppImage:权限不够）
+
+- ……在执行一个程序之前，必须给予它可执行权限。
+- 解决方法: `chmod +x Qv2ray.AppImage`
