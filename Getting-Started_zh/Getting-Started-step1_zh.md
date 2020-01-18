@@ -86,7 +86,7 @@ OK，安装结束。
 
 ### 源码编译
 
-- 请参考 [手动构建Qv2ray](Manually-Build-Qv2ray) 页面。
+- 请参考 [手动构建Qv2ray](Manually-Build-Qv2ray_zh) 页面。
 
 --------------------------
 
