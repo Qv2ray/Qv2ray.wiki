@@ -78,7 +78,8 @@ $ sudo pacman -U qv2ray-dev-git-v1.99.4.2550-1-x86_64.pkg.tar.zst
 
 You are done.
 
-##### c. Getting from flathub (highly recommended for all distros user)
+#### 4. Getting from App Stores
+##### Flathub (highly recommended for all distros user)
 
 1. Download and set up flatpak by following their [guide](https://flatpak.org/setup/).
 2. Install Qv2ray.
