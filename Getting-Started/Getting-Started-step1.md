@@ -88,6 +88,8 @@ You are done.
 $ flatpak install com.github.Qv2ray
 ```
 
+**Warning! You shouldn't change the default vcore path because of the sandbox permission.**
+
 ### Building From Source
 
 - Please refer to [Manually-Build-Qv2ray](Manually-Build-Qv2ray) Page.
