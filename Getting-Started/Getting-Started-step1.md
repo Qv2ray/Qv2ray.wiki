@@ -30,7 +30,15 @@ If you are fed up with the functionalities of stable versions and willing to try
 
 You may acquire officially maintained `PKGBUILD` file from AUR (Arch User Repository, https://aur.archlinux.org/), which will instruct the build process of Qv2ray.
 
-##### a. Getting from AUR, using an AUR Helper
+##### a. Install directly from `archlinuxcn` (recommended)
+We have made ourselves into `archlinuxcn` repository. If you are already using it, simply type in your terminal:
+```shell
+sudo pacman -Syy qv2ray
+```
+
+And that shall be done. You may also want to install `v2ray` package group afterwards.
+
+##### b. Getting from AUR, using an AUR Helper
 
 You may use an AUR helper such as `yay`,  `yaourt`,  `pikaur` and so on to automatically handle the build process of AUR packages. 
 
@@ -60,7 +68,7 @@ $ yay -S qv2ray-dev-git
 
 Qv2ray will be ready to use after finishing the command.
 
-##### b. Getting from AUR, the hard way
+##### c. Getting from AUR, the hard way
 
 ```bash
 # 1. Clone the AUR repository (`qv2ray-dev-git` as an example):
@@ -90,7 +98,7 @@ $ flatpak install com.github.Qv2ray
 
 **Warning! You shouldn't change the default vcore path because of the sandbox permission.**
 
-### Building From Source
+### 5. Building From Source
 
 - Please refer to [Manually-Build-Qv2ray](Manually-Build-Qv2ray) Page.
 
