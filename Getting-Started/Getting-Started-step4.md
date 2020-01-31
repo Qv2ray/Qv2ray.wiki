@@ -67,7 +67,7 @@ For those applications that does not work with the methods above, you may have a
 First, you should install `proxychains-ng`. Installation methods varies with each operating system, but the [official repository](https://github.com/rofl0r/proxychains-ng) shall give you an instruction.
 
 Edit `/etc/proxychains.conf` (for global proxychains) or `$HOME/.proxychains/proxychains.conf` (for user), edit `[ProxyList]` section and change the proxy to SOCKS5 Proxy in Qv2ray:
-```
+```ini
 [ProxyList]
 socks5  127.0.0.1  1088
 ```
