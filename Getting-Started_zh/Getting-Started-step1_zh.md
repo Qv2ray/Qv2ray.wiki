@@ -5,11 +5,11 @@
 你需要先下载Qv2ray的某个版本的Release文件才能开始使用Qv2ray。
 
 ### 1. GitHub Release 二进制文件
-从 [Qv2ray GitHub Release](https://github.com/lhy0403/Qv2ray/releases) 页面下载Qv2ray编译好的二进制版本。 推荐 **Windows** 和 **macOS** 用户采取这种方法。 这种方法同样适用于没有合适的Qv2ray软件包的Linux发行版来安装。
+从 [Qv2ray GitHub Release](https://github.com/Qv2ray/Qv2ray/releases) 页面下载Qv2ray编译好的二进制版本。 推荐 **Windows** 和 **macOS** 用户采取这种方法。 这种方法同样适用于没有合适的Qv2ray软件包的Linux发行版来安装。
 
 遵循如下步骤:
-1. 在浏览器中打开 [Qv2ray GitHub Release 页面](https://github.com/lhy0403/Qv2ray/releases) 。
-2. 选择一个Release版本。 或者直接下载[最新版](https://github.com/lhy0403/Qv2ray/releases/latest).
+1. 在浏览器中打开 [Qv2ray GitHub Release 页面](https://github.com/Qv2ray/Qv2ray/releases) 。
+2. 选择一个Release版本。 或者直接下载[最新版](https://github.com/Qv2ray/Qv2ray/releases/latest).
 3. 选择一个能在你的系统平台上运行的软件版本，然后下载。 例如:
    - 对于64位windows系统的用户: `Qv2ray-refs.tags.*******-win64.zip`
    - 对于64位基于Linux发行版系统的用户: `Qv2ray-refs.tags.*******-linux.AppImage`
@@ -21,9 +21,9 @@
 不喜欢稳定版的功能，想要尝试不断开发中的新功能？你可以
 下载Github Actions中的编译版本：
 
-1. 在浏览器中打开 [Qv2ray GitHub Actions 页面](https://github.com/lhy0403/Qv2ray/actions) 。
+1. 在浏览器中打开 [Qv2ray GitHub Actions 页面](https://github.com/Qv2ray/Qv2ray/actions) 。
 2. 选择一个最近的成功编译的版本（会显示为✔️）然后点击。
-你会进入这个版本的详细页面。比如 [这里](https://github.com/lhy0403/Qv2ray/commit/de88bfc69e50bf7c4ce034756720bf06df42612a/checks?check_suite_id=377218225).
+你会进入这个版本的详细页面。比如 [这里](https://github.com/Qv2ray/Qv2ray/commit/de88bfc69e50bf7c4ce034756720bf06df42612a/checks?check_suite_id=377218225).
 3. 点击 **Artifacts** 展开下拉菜单, 然后根据你的平台选择一个二进制包并下载。
 
 ### 3. 在包管理系统中安装此软件
