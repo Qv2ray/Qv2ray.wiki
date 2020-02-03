@@ -11,8 +11,8 @@ Downloading stable release binary from [https://github.com/Qv2ray/Qv2ray/release
 
 Do as the follows:
 
-#Open [Qv2ray GitHub Release Page](https://github.com/Qv2ray/Qv2ray/releases) in a web browser.
-#Choose a version from the releases. Or, optionally, you may use the [Latest Release](https://github.com/Qv2ray/Qv2ray/releases/latest).
+#Open [https://github.com/Qv2ray/Qv2ray/releases Qv2ray GitHub Release Page] in a web browser.
+#Choose a version from the releases. Or, optionally, you may use the [https://github.com/Qv2ray/Qv2ray/releases/latest Latest Release].
 #Choose in Assets according to your platform and download it! For example:
 #*For Windows 64bit Users: <code>Qv2ray-refs.tags.*******-win64.zip</code>
 #*For Linux 64bit Users: <code>Qv2ray-refs.tags.*******-linux.AppImage</code>
