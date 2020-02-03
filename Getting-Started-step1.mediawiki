@@ -2,7 +2,7 @@
 This document will guide you through the basic setup of Qv2ray.
 __TOC__
 
-== Getting Qv2ray Distribution ==
+== Step 1: Getting Qv2ray Distribution ==
 
 To get started with Qv2ray, you should first obtain a release of Qv2ray. 
 
@@ -61,7 +61,7 @@ Then, choose the adequate version of Qv2ray to install. There are two versions a
 *'''Stable version''', with package name '''qv2ray'''. This package is built from the master branch of Git repository, and shall be stable enough for cautious users. 
 *'''Development version''', with package name '''qv2ray-dev-git'''. This package is built from the dev branch of Git repository. Along with the newest features and improvements, there are potential risks for using an unstable distribution. 
 
-:::warning:  NOTES FOR "STABLE" VERSION 1:
+:: :warning: NOTES FOR "STABLE" VERSION 1:
 ::With the release of Qv2ray v1.99.5 (v2 RC 2), the "stable" version v1.3.8.0, will not be maintained for a very long time. We'd suggest users try qv2ray-dev-git in order to push forward the development process of our project. However, patches of crucial bugs in v1.3.8.0 will be back-ported, if the team members are free.
 
 Choose according to your actual situation. Here, we choose to install qv2ray-dev-git:
@@ -100,14 +100,14 @@ You are done.
 $ flatpak install com.github.Qv2ray
 ```
 
-:::warning: '''You shouldn't change the default vcore path because of the sandbox permission.'''
+:: :warning: '''You shouldn't change the default vcore path because of the sandbox permission.'''
 
 === Building From Source ===
 
 Please refer to [Manually-Build-Qv2ray] Page.
 
 
-== Configuring v2ray Core ==
+== Step 2: Configuring v2ray Core ==
 After a correct and successful installation of Qv2ray onto your system, it is necessary to configure Qv2ray on v2ray core files before actually using it. 
 
 === Download & Install the v2ray core files ===
@@ -126,3 +126,5 @@ geoip.dat   geosite.dat   v2ctl   v2ray
 === Configure Qv2ray to use the installed core ===
 
 Go to Preference Window, set the vCore path to the v2ray core binary (not the folder called v2ray. but the binary executable file), and set the assets path to the directory where geoip.dat and geosite.dat is contained in.
+
+== Step 3: Importing Hosts into Qv2ray ==
