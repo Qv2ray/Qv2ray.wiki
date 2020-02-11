@@ -20,7 +20,7 @@ There are many ways to help improve Qv2ray, even if you do not know how to code.
 Here are some of them:
 
 1. 🌐 **Translations**. Help to translate Qv2ray to more languages, or, improve the quality of current translations:
-   You may find us at https://crowdin.com/project/qv2ray.
+   You may find us at https://www.transifex.com/qv2ray/qv2ray.
 2. 🐛 **Reporting Bugs**. Report bugs or incidents of Qv2ray, by posting an issue at https://github.com/Qv2ray/Qv2ray/issues.
 3. 💡 **Suggest New Features**. https://github.com/Qv2ray/Qv2ray
 4. ⚙️ **Hacking Qv2ray**. Check out and hack the code of Qv2ray, followed by high-quality pull requests!
