@@ -104,7 +104,7 @@ $ flatpak install com.github.Qv2ray
 
 === Building From Source ===
 
-Please refer to [Manually-Build-Qv2ray] Page.
+Please refer to [https://github.com/Qv2ray/Qv2ray/wiki/Manually-Build-Qv2ray Manually-Build-Qv2ray] Page.
 
 
 == Step 2: Configuring v2ray Core ==
