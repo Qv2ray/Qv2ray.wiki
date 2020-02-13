@@ -19,7 +19,7 @@ Please make sure you have already met all the dependency requirements.
 - OpenSSL
   - The build may **not** fail if you don't have it since it's a **runtime dependency**.
 
-- A compiler, clang, GCC or MinGW with std-c++11 support.
+- A compiler, clang, GCC or MinGW with std-c++17 support. At lease GCC-7
 
 
 ## 1. Obtaining Source Code
