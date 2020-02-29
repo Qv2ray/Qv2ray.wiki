@@ -69,7 +69,22 @@ java -DsocksProxyHost=127.0.0.1 -DsocksProxyPort=1088 javacommand
 ssh -o "ProxyCommand=socat - PROXY:localhost:%h:%p,proxyport=8000" user@remotehost
 ```
 
+对`electron`应用(如 Chrome, Simplenote, Notion 等)，可通过`--args` 设置代理，如：
+```
+simplenote --args --proxy-server=127.0.0.1:1081
+```
 
+对`git`，可通过`config http.proxy`设置代理，如：
+```
+git config --global http.proxy http://127.0.0.1:1081
+git config --global https.proxy http://127.0.0.1:1081
+```
+
+对`snap`，可通过`set system proxy.http`设置代理，如：
+```
+sudo snap set system proxy.http="http://127.0.0.1:1081" 
+sudo snap set system proxy.https="http://127.0.0.1:1081" 
+```
 
 ##### 方法三：GNOME系统设置
 
