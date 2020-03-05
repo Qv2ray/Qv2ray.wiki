@@ -9,26 +9,27 @@ These below are the steps.
 
 Please make sure you have already met all the dependency requirements.
 
-- Qt version >= 5.12
-  - Qt version 5.12 and 5.13, 5.14 is recommended
+- Qt version >= 5.13
+  - Qt 5.14 is recommended
   - Even Qt 5.11 is the current LTS version, we do not provide support for the old versions of Qt.
+  - We stopped supporting Qt 5.12, but building Qv2ray against 5.12 should not fail.
 
 - gRPC & protobuf
-  - It's now required if you want to use the `dev` version. There are no such dependencies in the `version-v1` branch.
+  - prorogue is an mandatory dependency, where gRPC is not.
+  - To build against gRPC, add CONFIG+=use_grpc when running qmake, see below.
 
 - OpenSSL
   - The build may **not** fail if you don't have it since it's a **runtime dependency**.
 
-- A compiler with std-c++17 nested namespace support.
+- A compiler with std-c++17 nested namespace and inline variable support.
   - GCC-7 is known to be supported
   - MSVC at least VC14.2 
 
 
 ## 1. Obtaining Source Code
  There are various approaches to obtain the source code of Qv2ray. You can get it from:
-- Source Control System (GitHub): `git clone https://github.com/lhy0403/Qv2ray`
-- Latest Release: See the `Source Code` Section of the latest [GitHub release](https://github.com/lhy0403/Qv2ray/releases/latest)
-- Directly download the source code of a branch (not suggested, since it may lack of information of submodules.)
+- Source Control System: `git clone https://github.com/Qv2ray/Qv2ray`
+- Directly download the source code of a branch (it’s not suggested for the lack of submodules’ metadata.)
 
 ## Build instructions
 
@@ -37,16 +38,6 @@ Assume you have Qt installed and currently configured the $PATH which can execut
 ### Build Scripts
 ```bash
 cd Qv2ray
-
-# To build Qv2ray, it's necessary to generate gRPC and Protobuf headers
-#     since they are used in the API subsystem.
-#
-For Linux users: ./tools/gen_grpc.sh
-For macOS users: ./tools/deps_macOS.sh
-For Windows users: .\tools\grpc_gen.bat
-#
-# After using the above shell script, 4 files will be generated into the ./lib directory.
-#     Please read below about the details of the shell scripts used above, if interested.
 
 mkdir build && cd build
 
